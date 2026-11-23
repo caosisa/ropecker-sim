@@ -1,0 +1,6 @@
+$ python ropecker.py cases/normal.json --no-protect
+[입력] 정상: 일반 호출·복귀 분기, gadget 2개 연쇄 (과거 2 + 미래 0)
+       LBR 16개, 스택 반환 주소 1개
+[보호] 미적용 (검사 없음)
+[결과] 실행 계속, 스택의 분기 1개 모두 실행됨
+[종료 코드] 0

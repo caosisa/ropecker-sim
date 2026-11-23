@@ -1,0 +1,6 @@
+$ python ropecker.py cases/boundary.json --no-protect
+[입력] 경계: gadget 11개 연쇄 (과거 6 + 미래 5)
+       LBR 16개, 스택 반환 주소 6개
+[보호] 미적용 (검사 없음)
+[결과] 실행 계속, 스택의 분기 6개 모두 실행됨
+[종료 코드] 0
