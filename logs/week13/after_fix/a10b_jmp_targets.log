@@ -1,0 +1,23 @@
+# A10b: A10과 같은 연쇄, jmp 목적지를 jmp_targets로 명시
+# 방향: 알려진 한계
+# 기대: ROP 탐지 (종료 코드 1)
+
+$ python ropecker.py cases/week13/a10b_jmp_targets.json --no-protect
+[입력] A10b: A10과 같은 연쇄, jmp 목적지를 jmp_targets로 명시
+       LBR 16개, 스택 반환 주소 1개
+[보호] 미적용 (검사 없음)
+[결과] 실행 계속, 스택의 분기 1개 모두 실행됨
+[종료 코드] 0
+
+$ python ropecker.py cases/week13/a10b_jmp_targets.json
+[입력] A10b: A10과 같은 연쇄, jmp 목적지를 jmp_targets로 명시
+       LBR 16개, 스택 반환 주소 1개
+[보호] 적용 (T=11, gadget 최대 길이=6)
+[분석] gadget 시작 주소 165개 등록
+[과거] 길이 6: 0x8050 0x8040 0x8030 0x8020 0x8010 0x8000
+[미래] 길이 6: 0x8060 0x8070 0x8080 0x8090 0x80a0 0x80b0
+[합산] 6 + 6 = 12 >= 11
+[판정] ROP 탐지, 실행 중단
+[종료 코드] 1
+
+# 결과: 기대와 일치

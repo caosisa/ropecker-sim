@@ -65,3 +65,51 @@ def test_exit_codes():
     assert rp.main([case("normal.json")]) == rp.EXIT_OK
     assert rp.main([case("attack.json")]) == rp.EXIT_ROP
     assert rp.main([case("missing.json")]) == rp.EXIT_INPUT
+
+
+# --- 13주차: 반례 수정 확인 ---
+def test_decimal_and_hex_addresses():
+    assert rp.addr("32768") == rp.addr("0x8000") == rp.addr("0X00008000") == rp.addr(32768) == 0x8000
+    for bad in ("", "8g", "-1", None, True, 1.5 if False else "0x"):
+        try:
+            rp.addr(bad)
+        except rp.InputError:
+            continue
+        raise AssertionError(f"오류가 나야 함: {bad!r}")
+
+
+def week13(name, *extra):
+    return rp.main([os.path.join(ROOT, "cases", "week13", name), *extra])
+
+
+def test_c1_decimal_notation_same_as_boundary():
+    assert week13("a04_decimal_addr.json") == rp.EXIT_ROP
+
+
+def test_c2_missing_field_is_input_error():
+    assert week13("a07_missing_field.json") == rp.EXIT_INPUT
+
+
+def test_c3_threshold_below_one_is_input_error():
+    assert week13("a13_threshold0.json", "--threshold", "0") == rp.EXIT_INPUT
+    assert week13("a01_len10.json", "--max-gadget-len", "0") == rp.EXIT_INPUT
+
+
+def test_c4_jmp_targets_followed():
+    case = rp.load_case(os.path.join(ROOT, "cases", "week13", "a10b_jmp_targets.json"))
+    r = rp.detect(case, 11, 6)
+    assert (len(r["past"]), len(r["future"]), r["rop"], r["stub_hit"]) == (6, 6, True, False)
+
+
+def test_jmp_target_cycle_terminates():
+    code = {0: "op", 1: "ijmp"}
+    db = rp.build_gadget_db(code, 6)
+    chain, _ = rp.future_chain(db, [0], {0: 0})
+    assert len(chain) == rp.FUTURE_LIMIT
+
+
+def test_malformed_structures_are_input_errors(tmp_path):
+    for body in ('[]', '{"code": []}', '{"lbr": [1]}', '{"stack": 5}', '{"code": {"0x1": ["nop"]}}'):
+        f = tmp_path / "bad.json"
+        f.write_text(body, encoding="utf-8")
+        assert rp.main([str(f)]) == rp.EXIT_INPUT, body

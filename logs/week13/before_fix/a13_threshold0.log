@@ -1,0 +1,23 @@
+# A13: 임계값 T = 0으로 실행 (gadget 2개 연쇄)
+# 방향: 경계값
+# 기대: 입력 오류 (종료 코드 2)
+
+$ python ropecker.py cases/week13/a13_threshold0.json --threshold 0 --no-protect
+[입력] A13: 임계값 T = 0으로 실행 (gadget 2개 연쇄)
+       LBR 16개, 스택 반환 주소 2개
+[보호] 미적용 (검사 없음)
+[결과] 실행 계속, 스택의 분기 2개 모두 실행됨
+[종료 코드] 0
+
+$ python ropecker.py cases/week13/a13_threshold0.json --threshold 0
+[입력] A13: 임계값 T = 0으로 실행 (gadget 2개 연쇄)
+       LBR 16개, 스택 반환 주소 2개
+[보호] 적용 (T=0, gadget 최대 길이=6)
+[분석] gadget 시작 주소 195개 등록
+[과거] 길이 1: 0x8000
+[미래] 길이 1: 0x8010
+[합산] 1 + 1 = 2 >= 0
+[판정] ROP 탐지, 실행 중단
+[종료 코드] 1
+
+# 결과: 기대와 다름

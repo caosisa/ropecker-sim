@@ -56,6 +56,14 @@ def jmp_chain_case():
     return {"code": code, "lbr": lbr, "stack": [h(a) for a in addrs[6:]] + [h(0xF000)]}
 
 
+def jmp_chain_with_targets():
+    c = jmp_chain_case()
+    hops = c["stack"]                       # 첫 gadget, 그 다음 목적지들, 마지막은 비-gadget
+    c["jmp_targets"] = {hops[i]: hops[i + 1] for i in range(len(hops) - 1)}
+    c["stack"] = hops[:1]
+    return c
+
+
 def small_funcs_case():
     """정상 프로그램: 작은 함수가 11단계로 중첩 호출된 뒤 차례로 복귀한다.
     복귀 지점마다 명령어 3개 뒤에 다시 ret이 있어 gadget 형태가 된다."""
@@ -127,6 +135,8 @@ CASES = {
                                       name="A9: gadget 14개 연쇄 중간에 명령어 7개짜리 긴 gadget 1개"),
     "a10_jmp_chain.json": with_meta(jmp_chain_case(), "알려진 한계", ROP,
                                     name="A10: jmp 기반 gadget 12개 연쇄 (과거 6 + 미래 6)"),
+    "a10b_jmp_targets.json": with_meta(jmp_chain_with_targets(), "알려진 한계", ROP,
+                                       name="A10b: A10과 같은 연쇄, jmp 목적지를 jmp_targets로 명시"),
     "a11_small_funcs.json": with_meta(small_funcs_case(), "알려진 한계", OK,
                                       name="A11: 정상 프로그램, 작은 함수 11단계 중첩 호출 후 연속 복귀"),
     "a12_glued.json": with_meta(glued_case(), "알려진 한계", ROP,

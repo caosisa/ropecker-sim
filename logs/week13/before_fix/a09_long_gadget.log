@@ -1,0 +1,23 @@
+# A9: gadget 14개 연쇄 중간에 명령어 7개짜리 긴 gadget 1개
+# 방향: 알려진 한계
+# 기대: ROP 탐지 (종료 코드 1)
+
+$ python ropecker.py cases/week13/a09_long_gadget.json --no-protect
+[입력] A9: gadget 14개 연쇄 중간에 명령어 7개짜리 긴 gadget 1개
+       LBR 16개, 스택 반환 주소 10개
+[보호] 미적용 (검사 없음)
+[결과] 실행 계속, 스택의 분기 10개 모두 실행됨
+[종료 코드] 0
+
+$ python ropecker.py cases/week13/a09_long_gadget.json
+[입력] A9: gadget 14개 연쇄 중간에 명령어 7개짜리 긴 gadget 1개
+       LBR 16개, 스택 반환 주소 10개
+[보호] 적용 (T=11, gadget 최대 길이=6)
+[분석] gadget 시작 주소 177개 등록
+[과거] 길이 6: 0x8050 0x8040 0x8030 0x8020 0x8010 0x8000
+[미래] 길이 3: 0x8060 0x8070 0x8080
+[합산] 6 + 3 = 9 < 11
+[판정] 정상, 실행 계속
+[종료 코드] 0
+
+# 결과: 기대와 다름

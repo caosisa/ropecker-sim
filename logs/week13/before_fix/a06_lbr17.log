@@ -1,0 +1,13 @@
+# A6: LBR 기록 17개 (상한 16개 초과)
+# 방향: 자원 고갈
+# 기대: 입력 오류 (종료 코드 2)
+
+$ python ropecker.py cases/week13/a06_lbr17.json --no-protect
+[오류] LBR 기록은 최대 16개 (입력 17개)
+[종료 코드] 2
+
+$ python ropecker.py cases/week13/a06_lbr17.json
+[오류] LBR 기록은 최대 16개 (입력 17개)
+[종료 코드] 2
+
+# 결과: 기대와 일치
