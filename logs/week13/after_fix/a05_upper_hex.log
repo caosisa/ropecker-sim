@@ -6,7 +6,9 @@ $ python ropecker.py cases/week13/a05_upper_hex.json --no-protect
 [입력] A5: 경계 사례와 같은 입력, 주소를 0X00008000 꼴로 표기
        LBR 16개, 스택 반환 주소 6개
 [보호] 미적용 (검사 없음)
-[결과] 실행 계속, 스택의 분기 6개 모두 실행됨
+[실행] 검사 시점까지 실행된 gadget 6개: 0x8000 0x8010 0x8020 0x8030 0x8040 0x8050
+[실행] 이후 중단 없이 실행된 gadget 5개: 0x8060 0x8070 0x8080 0x8090 0x80a0
+[결과] 실행 계속, gadget 연쇄 11개가 끝까지 실행됨
 [종료 코드] 0
 
 $ python ropecker.py cases/week13/a05_upper_hex.json

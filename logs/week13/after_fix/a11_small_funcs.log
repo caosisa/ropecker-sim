@@ -6,7 +6,9 @@ $ python ropecker.py cases/week13/a11_small_funcs.json --no-protect
 [입력] A11: 정상 프로그램, 작은 함수 11단계 중첩 호출 후 연속 복귀
        LBR 16개, 스택 반환 주소 1개
 [보호] 미적용 (검사 없음)
-[결과] 실행 계속, 스택의 분기 1개 모두 실행됨
+[실행] 검사 시점까지 실행된 gadget 11개: 0x5000 0x5010 0x5020 0x5030 0x5040 0x5050 0x5060 0x5070 0x5080 0x5090 0x50a0
+[실행] 이후 중단 없이 실행된 gadget 0개: (없음)
+[결과] 실행 계속, gadget 연쇄 11개가 끝까지 실행됨
 [종료 코드] 0
 
 $ python ropecker.py cases/week13/a11_small_funcs.json

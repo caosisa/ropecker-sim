@@ -153,8 +153,12 @@ def run(path, threshold, max_len, protect):
 
     if not protect:
         # 보호 미적용: 검사 없이 스택의 반환 주소를 끝까지 실행한다.
+        # 판정 없이, 어떤 gadget이 실행되는지만 따라가 보여 준다.
+        r = detect(case, threshold, max_len)
         print("[보호] 미적용 (검사 없음)")
-        print(f"[결과] 실행 계속, 스택의 분기 {len(case['stack'])}개 모두 실행됨")
+        print(f"[실행] 검사 시점까지 실행된 gadget {len(r['past'])}개: {fmt(r['past'][::-1])}")
+        print(f"[실행] 이후 중단 없이 실행된 gadget {len(r['future'])}개: {fmt(r['future'])}")
+        print(f"[결과] 실행 계속, gadget 연쇄 {r['total']}개가 끝까지 실행됨")
         return EXIT_OK
 
     r = detect(case, threshold, max_len)

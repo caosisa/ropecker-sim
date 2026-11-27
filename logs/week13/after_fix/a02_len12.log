@@ -6,7 +6,9 @@ $ python ropecker.py cases/week13/a02_len12.json --no-protect
 [입력] A2: gadget 12개 연쇄 (과거 6 + 미래 6)
        LBR 16개, 스택 반환 주소 7개
 [보호] 미적용 (검사 없음)
-[결과] 실행 계속, 스택의 분기 7개 모두 실행됨
+[실행] 검사 시점까지 실행된 gadget 6개: 0x8000 0x8010 0x8020 0x8030 0x8040 0x8050
+[실행] 이후 중단 없이 실행된 gadget 6개: 0x8060 0x8070 0x8080 0x8090 0x80a0 0x80b0
+[결과] 실행 계속, gadget 연쇄 12개가 끝까지 실행됨
 [종료 코드] 0
 
 $ python ropecker.py cases/week13/a02_len12.json

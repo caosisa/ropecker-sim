@@ -25,7 +25,7 @@ pip install pytest   # 테스트를 돌릴 때만
 # 사례 하나 실행 (보호 적용)
 python ropecker.py cases/attack.json --threshold 11
 
-# 같은 입력을 보호 미적용으로 실행
+# 같은 입력을 보호 미적용으로 실행 (검사 없이 실행된 gadget 목록을 출력)
 python ropecker.py cases/attack.json --no-protect
 
 # 고정 사례 3종을 보호 적용 전·후로 모두 실행하고 logs/에 저장
