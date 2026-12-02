@@ -37,15 +37,16 @@ def test_boundary():
     assert (len(r["past"]), len(r["future"]), r["rop"]) == (6, 5, True)
 
 
-# --- 12주차 보완 확인 ---
+# --- 경계 아래와 합산 중단 ---
 def test_length_10_is_normal():
-    r = result("extra/w12_len10.json")
+    r = result("extra/a01_len10.json")
     assert (r["total"], r["rop"]) == (10, False)
 
 
-def test_chain_stops_at_non_gadget():
-    r = result("extra/w12_broken.json")
-    assert (len(r["past"]), len(r["future"]), r["rop"]) == (6, 3, False)
+def test_future_stops_at_non_gadget():
+    code = {0: "op", 1: "ret", 10: "op", 11: "ret", 20: "op"}
+    db = rp.build_gadget_db(code, 6)
+    assert rp.future_chain(db, [0, 20, 10]) == ([0], False)
 
 
 def test_past_stops_at_non_indirect_source():

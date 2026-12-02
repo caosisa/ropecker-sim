@@ -29,7 +29,7 @@ def gadget_chain(count, base=0x8000):
     return {h(base + i * 0x10): GADGET for i in range(count)}, [base + i * 0x10 for i in range(count)]
 
 
-def chain_case(name, past, future, break_at=None):
+def chain_case(name, past, future):
     """앞쪽은 일반 분기로 채우고, 최신 past개는 gadget -> gadget 분기로 채운다.
     스택에는 이어질 gadget future개를 놓고, 마지막은 gadget이 아닌 주소로 끝낸다."""
     code, lbr = normal_lbr(16 - past)
@@ -42,8 +42,6 @@ def chain_case(name, past, future, break_at=None):
         prev_ret = a + 2
     stack = [h(a) for a in gaddrs[past:]]
     code[h(0xF000)] = LONG
-    if break_at is not None:
-        stack.insert(break_at, h(0xF000))  # 연쇄 중간에 gadget이 아닌 블록을 끼움
     stack.append(h(0xF000))
     return {"name": name, "code": code, "lbr": lbr, "stack": stack}
 
@@ -66,9 +64,6 @@ CASES = {
     "fixed/normal.json": normal_case(),
     "fixed/attack.json": chain_case("위반: gadget 17개 연쇄 (과거 9 + 미래 8)", 9, 8),
     "fixed/boundary.json": chain_case("경계: gadget 11개 연쇄 (과거 6 + 미래 5)", 6, 5),
-    # 12주차 보완 확인용 (고정 사례 아님)
-    "extra/w12_len10.json": chain_case("보완: gadget 10개 연쇄 (과거 5 + 미래 5)", 5, 5),
-    "extra/w12_broken.json": chain_case("보완: gadget 14개이지만 미래 3번째 뒤에 비-gadget (과거 6 + 미래 3)", 6, 8, break_at=3),
 }
 
 if __name__ == "__main__":
