@@ -2,7 +2,7 @@
 # 방향: 경계값
 # 기대: 정상 (종료 코드 0)
 
-$ python ropecker.py cases/week13/a01_len10.json --no-protect
+$ python src/ropecker.py cases/extra/a01_len10.json --no-protect
 [입력] A1: gadget 10개 연쇄 (과거 5 + 미래 5)
        LBR 16개, 스택 반환 주소 6개
 [보호] 미적용 (검사 없음)
@@ -11,7 +11,7 @@ $ python ropecker.py cases/week13/a01_len10.json --no-protect
 [결과] 실행 계속, gadget 연쇄 10개가 끝까지 실행됨
 [종료 코드] 0
 
-$ python ropecker.py cases/week13/a01_len10.json
+$ python src/ropecker.py cases/extra/a01_len10.json
 [입력] A1: gadget 10개 연쇄 (과거 5 + 미래 5)
        LBR 16개, 스택 반환 주소 6개
 [보호] 적용 (T=11, gadget 최대 길이=6)

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """13주차 추가 사례를 보호 적용 전·후로 실행하고 기대 결과와 비교한다.
-사용: python run_week13.py [로그 폴더 이름]   (기본 logs/week13)"""
+사용: python scripts/run_extra.py [로그 폴더]   (기본 results/extra/after_fix)"""
 import glob
 import json
 import os
@@ -8,23 +8,23 @@ import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
 
-HERE = os.path.dirname(os.path.abspath(__file__))
-os.chdir(HERE)
-OUT = sys.argv[1] if len(sys.argv) > 1 else "logs/week13"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.chdir(ROOT)
+OUT = sys.argv[1] if len(sys.argv) > 1 else "results/extra/after_fix"
 os.makedirs(OUT, exist_ok=True)
 ENV = dict(os.environ, PYTHONIOENCODING="utf-8")
 VERDICT = {0: "정상", 1: "ROP 탐지", 2: "입력 오류"}
 
 
 def run(path, extra):
-    cmd = [sys.executable, "ropecker.py", path, *extra]
+    cmd = [sys.executable, "src/ropecker.py", path, *extra]
     p = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", env=ENV)
     crashed = "Traceback" in p.stderr
     return p, ("비정상 종료(예외)" if crashed else VERDICT.get(p.returncode, "?")), "python " + " ".join(cmd[1:])
 
 
 rows, mismatches = [], 0
-for path in sorted(glob.glob("cases/week13/*.json")):
+for path in sorted(glob.glob("cases/extra/a*.json")):
     path = path.replace(os.sep, "/")
     with open(path, encoding="utf-8") as f:
         case = json.load(f)

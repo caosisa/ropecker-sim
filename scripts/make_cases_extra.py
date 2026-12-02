@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """13주차 추가 검증 사례를 만든 스크립트.
-각 사례의 기대 결과(expect)는 실행 전에 적었다. 결과물은 cases/week13/에 있다."""
+각 사례의 기대 결과(expect)는 실행 전에 적었다. 결과물은 cases/extra/에 있다."""
 import json
 import os
 
 from make_cases import GADGET, LONG, chain_case, gadget_chain, h, normal_lbr
 
-HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OK = {"verdict": "정상", "exit": 0}
 ROP = {"verdict": "ROP 탐지", "exit": 1}
 BAD = {"verdict": "입력 오류", "exit": 2}
@@ -147,6 +147,6 @@ CASES = {
 
 if __name__ == "__main__":
     for fname, case in CASES.items():
-        with open(os.path.join(HERE, "cases", "week13", fname), "w", encoding="utf-8") as f:
+        with open(os.path.join(ROOT, "cases", "extra", fname), "w", encoding="utf-8") as f:
             json.dump(case, f, ensure_ascii=False, indent=1)
         print("wrote", fname)

@@ -1,4 +1,4 @@
-$ python ropecker.py cases/attack.json --no-protect
+$ python src/ropecker.py cases/fixed/attack.json --no-protect
 [입력] 위반: gadget 17개 연쇄 (과거 9 + 미래 8)
        LBR 16개, 스택 반환 주소 9개
 [보호] 미적용 (검사 없음)

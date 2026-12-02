@@ -2,11 +2,11 @@
 # 방향: 표기 변형
 # 기대: 입력 오류 (종료 코드 2)
 
-$ python ropecker.py cases/week13/a07_missing_field.json --no-protect
+$ python src/ropecker.py cases/extra/a07_missing_field.json --no-protect
 [오류] 필수 항목 누락: 'to'
 [종료 코드] 2
 
-$ python ropecker.py cases/week13/a07_missing_field.json
+$ python src/ropecker.py cases/extra/a07_missing_field.json
 [오류] 필수 항목 누락: 'to'
 [종료 코드] 2
 

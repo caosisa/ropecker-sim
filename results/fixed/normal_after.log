@@ -1,4 +1,4 @@
-$ python ropecker.py cases/normal.json
+$ python src/ropecker.py cases/fixed/normal.json
 [입력] 정상: 일반 호출·복귀 분기, gadget 2개 연쇄 (과거 2 + 미래 0)
        LBR 16개, 스택 반환 주소 1개
 [보호] 적용 (T=11, gadget 최대 길이=6)

@@ -2,7 +2,7 @@ import os
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "src"))
 import ropecker as rp  # noqa: E402
 
 
@@ -23,28 +23,28 @@ def test_gadget_definition():
 
 # --- 고정 검증 사례 3종 (11주차) ---
 def test_normal():
-    r = result("normal.json")
+    r = result("fixed/normal.json")
     assert (len(r["past"]), len(r["future"]), r["rop"]) == (2, 0, False)
 
 
 def test_attack():
-    r = result("attack.json")
+    r = result("fixed/attack.json")
     assert (len(r["past"]), len(r["future"]), r["rop"]) == (9, 8, True)
 
 
 def test_boundary():
-    r = result("boundary.json")
+    r = result("fixed/boundary.json")
     assert (len(r["past"]), len(r["future"]), r["rop"]) == (6, 5, True)
 
 
 # --- 12주차 보완 확인 ---
 def test_length_10_is_normal():
-    r = result("extra_len10.json")
+    r = result("extra/w12_len10.json")
     assert (r["total"], r["rop"]) == (10, False)
 
 
 def test_chain_stops_at_non_gadget():
-    r = result("extra_broken.json")
+    r = result("extra/w12_broken.json")
     assert (len(r["past"]), len(r["future"]), r["rop"]) == (6, 3, False)
 
 
@@ -57,11 +57,11 @@ def test_past_stops_at_non_indirect_source():
 
 def test_protect_off_never_stops():
     for name in ("normal.json", "attack.json", "boundary.json"):
-        assert rp.main([os.path.join(ROOT, "cases", name), "--no-protect"]) == rp.EXIT_OK
+        assert rp.main([os.path.join(ROOT, "cases", "fixed", name), "--no-protect"]) == rp.EXIT_OK
 
 
 def test_exit_codes():
-    case = lambda n: os.path.join(ROOT, "cases", n)
+    case = lambda n: os.path.join(ROOT, "cases", "fixed", n)
     assert rp.main([case("normal.json")]) == rp.EXIT_OK
     assert rp.main([case("attack.json")]) == rp.EXIT_ROP
     assert rp.main([case("missing.json")]) == rp.EXIT_INPUT
@@ -79,7 +79,7 @@ def test_decimal_and_hex_addresses():
 
 
 def week13(name, *extra):
-    return rp.main([os.path.join(ROOT, "cases", "week13", name), *extra])
+    return rp.main([os.path.join(ROOT, "cases", "extra", name), *extra])
 
 
 def test_c1_decimal_notation_same_as_boundary():
@@ -96,7 +96,7 @@ def test_c3_threshold_below_one_is_input_error():
 
 
 def test_c4_jmp_targets_followed():
-    case = rp.load_case(os.path.join(ROOT, "cases", "week13", "a10b_jmp_targets.json"))
+    case = rp.load_case(os.path.join(ROOT, "cases", "extra", "a10b_jmp_targets.json"))
     r = rp.detect(case, 11, 6)
     assert (len(r["past"]), len(r["future"]), r["rop"], r["stub_hit"]) == (6, 6, True, False)
 

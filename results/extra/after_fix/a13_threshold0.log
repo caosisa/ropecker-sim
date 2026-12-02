@@ -2,11 +2,11 @@
 # 방향: 경계값
 # 기대: 입력 오류 (종료 코드 2)
 
-$ python ropecker.py cases/week13/a13_threshold0.json --threshold 0 --no-protect
+$ python src/ropecker.py cases/extra/a13_threshold0.json --threshold 0 --no-protect
 [오류] 임계값과 gadget 최대 길이는 1 이상이어야 함
 [종료 코드] 2
 
-$ python ropecker.py cases/week13/a13_threshold0.json --threshold 0
+$ python src/ropecker.py cases/extra/a13_threshold0.json --threshold 0
 [오류] 임계값과 gadget 최대 길이는 1 이상이어야 함
 [종료 코드] 2
 

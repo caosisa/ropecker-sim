@@ -2,7 +2,7 @@
 # 방향: 알려진 한계
 # 기대: 정상 (종료 코드 0)
 
-$ python ropecker.py cases/week13/a11_small_funcs.json --no-protect
+$ python src/ropecker.py cases/extra/a11_small_funcs.json --no-protect
 [입력] A11: 정상 프로그램, 작은 함수 11단계 중첩 호출 후 연속 복귀
        LBR 16개, 스택 반환 주소 1개
 [보호] 미적용 (검사 없음)
@@ -11,7 +11,7 @@ $ python ropecker.py cases/week13/a11_small_funcs.json --no-protect
 [결과] 실행 계속, gadget 연쇄 11개가 끝까지 실행됨
 [종료 코드] 0
 
-$ python ropecker.py cases/week13/a11_small_funcs.json
+$ python src/ropecker.py cases/extra/a11_small_funcs.json
 [입력] A11: 정상 프로그램, 작은 함수 11단계 중첩 호출 후 연속 복귀
        LBR 16개, 스택 반환 주소 1개
 [보호] 적용 (T=11, gadget 최대 길이=6)

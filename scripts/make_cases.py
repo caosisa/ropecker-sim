@@ -4,7 +4,7 @@
 import json
 import os
 
-HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GADGET = ["op", "op", "ret"]   # 명령어 3개, ret으로 끝남 -> gadget
 LONG = ["op"] * 7 + ["ret"]    # 명령어 8개 -> 시작 주소는 gadget 아님 (6개 초과)
 
@@ -63,16 +63,16 @@ def normal_case():
 
 CASES = {
     # 11주차에 고정한 검증 사례 3종
-    "normal.json": normal_case(),
-    "attack.json": chain_case("위반: gadget 17개 연쇄 (과거 9 + 미래 8)", 9, 8),
-    "boundary.json": chain_case("경계: gadget 11개 연쇄 (과거 6 + 미래 5)", 6, 5),
+    "fixed/normal.json": normal_case(),
+    "fixed/attack.json": chain_case("위반: gadget 17개 연쇄 (과거 9 + 미래 8)", 9, 8),
+    "fixed/boundary.json": chain_case("경계: gadget 11개 연쇄 (과거 6 + 미래 5)", 6, 5),
     # 12주차 보완 확인용 (고정 사례 아님)
-    "extra_len10.json": chain_case("보완: gadget 10개 연쇄 (과거 5 + 미래 5)", 5, 5),
-    "extra_broken.json": chain_case("보완: gadget 14개이지만 미래 3번째 뒤에 비-gadget (과거 6 + 미래 3)", 6, 8, break_at=3),
+    "extra/w12_len10.json": chain_case("보완: gadget 10개 연쇄 (과거 5 + 미래 5)", 5, 5),
+    "extra/w12_broken.json": chain_case("보완: gadget 14개이지만 미래 3번째 뒤에 비-gadget (과거 6 + 미래 3)", 6, 8, break_at=3),
 }
 
 if __name__ == "__main__":
     for fname, case in CASES.items():
-        with open(os.path.join(HERE, "cases", fname), "w", encoding="utf-8") as f:
+        with open(os.path.join(ROOT, "cases", *fname.split("/")), "w", encoding="utf-8") as f:
             json.dump(case, f, ensure_ascii=False, indent=1)
         print("wrote", fname)

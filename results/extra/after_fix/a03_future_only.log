@@ -2,7 +2,7 @@
 # 방향: 경계값
 # 기대: ROP 탐지 (종료 코드 1)
 
-$ python ropecker.py cases/week13/a03_future_only.json --no-protect
+$ python src/ropecker.py cases/extra/a03_future_only.json --no-protect
 [입력] A3: LBR 기록 0개, 스택에 gadget 11개 (과거 0 + 미래 11)
        LBR 0개, 스택 반환 주소 12개
 [보호] 미적용 (검사 없음)
@@ -11,7 +11,7 @@ $ python ropecker.py cases/week13/a03_future_only.json --no-protect
 [결과] 실행 계속, gadget 연쇄 11개가 끝까지 실행됨
 [종료 코드] 0
 
-$ python ropecker.py cases/week13/a03_future_only.json
+$ python src/ropecker.py cases/extra/a03_future_only.json
 [입력] A3: LBR 기록 0개, 스택에 gadget 11개 (과거 0 + 미래 11)
        LBR 0개, 스택 반환 주소 12개
 [보호] 적용 (T=11, gadget 최대 길이=6)
