@@ -1,0 +1,391 @@
+T,input,kind,length,past,future,total,verdict
+5,attack_04.json,attack,4,2,2,4,정상
+5,attack_05.json,attack,5,2,3,5,ROP 탐지
+5,attack_06.json,attack,6,3,3,6,ROP 탐지
+5,attack_07.json,attack,7,3,4,7,ROP 탐지
+5,attack_08.json,attack,8,4,4,8,ROP 탐지
+5,attack_09.json,attack,9,4,5,9,ROP 탐지
+5,attack_10.json,attack,10,5,5,10,ROP 탐지
+5,attack_11.json,attack,11,5,6,11,ROP 탐지
+5,attack_12.json,attack,12,6,6,12,ROP 탐지
+5,attack_13.json,attack,13,6,7,13,ROP 탐지
+5,attack_14.json,attack,14,7,7,14,ROP 탐지
+5,attack_15.json,attack,15,7,8,15,ROP 탐지
+5,attack_16.json,attack,16,8,8,16,ROP 탐지
+5,attack_17.json,attack,17,8,9,17,ROP 탐지
+5,attack_18.json,attack,18,9,9,18,ROP 탐지
+5,attack_19.json,attack,19,9,10,19,ROP 탐지
+5,attack_20.json,attack,20,10,10,20,ROP 탐지
+5,normal_00.json,normal,0,0,0,0,정상
+5,normal_01.json,normal,1,1,0,1,정상
+5,normal_02.json,normal,2,2,0,2,정상
+5,normal_03.json,normal,3,3,0,3,정상
+5,normal_04.json,normal,4,4,0,4,정상
+5,normal_05.json,normal,5,5,0,5,ROP 탐지
+5,normal_06.json,normal,6,6,0,6,ROP 탐지
+5,normal_07.json,normal,7,7,0,7,ROP 탐지
+5,normal_08.json,normal,8,8,0,8,ROP 탐지
+5,normal_09.json,normal,9,9,0,9,ROP 탐지
+5,normal_10.json,normal,10,10,0,10,ROP 탐지
+5,normal_11.json,normal,11,11,0,11,ROP 탐지
+5,normal_12.json,normal,12,12,0,12,ROP 탐지
+6,attack_04.json,attack,4,2,2,4,정상
+6,attack_05.json,attack,5,2,3,5,정상
+6,attack_06.json,attack,6,3,3,6,ROP 탐지
+6,attack_07.json,attack,7,3,4,7,ROP 탐지
+6,attack_08.json,attack,8,4,4,8,ROP 탐지
+6,attack_09.json,attack,9,4,5,9,ROP 탐지
+6,attack_10.json,attack,10,5,5,10,ROP 탐지
+6,attack_11.json,attack,11,5,6,11,ROP 탐지
+6,attack_12.json,attack,12,6,6,12,ROP 탐지
+6,attack_13.json,attack,13,6,7,13,ROP 탐지
+6,attack_14.json,attack,14,7,7,14,ROP 탐지
+6,attack_15.json,attack,15,7,8,15,ROP 탐지
+6,attack_16.json,attack,16,8,8,16,ROP 탐지
+6,attack_17.json,attack,17,8,9,17,ROP 탐지
+6,attack_18.json,attack,18,9,9,18,ROP 탐지
+6,attack_19.json,attack,19,9,10,19,ROP 탐지
+6,attack_20.json,attack,20,10,10,20,ROP 탐지
+6,normal_00.json,normal,0,0,0,0,정상
+6,normal_01.json,normal,1,1,0,1,정상
+6,normal_02.json,normal,2,2,0,2,정상
+6,normal_03.json,normal,3,3,0,3,정상
+6,normal_04.json,normal,4,4,0,4,정상
+6,normal_05.json,normal,5,5,0,5,정상
+6,normal_06.json,normal,6,6,0,6,ROP 탐지
+6,normal_07.json,normal,7,7,0,7,ROP 탐지
+6,normal_08.json,normal,8,8,0,8,ROP 탐지
+6,normal_09.json,normal,9,9,0,9,ROP 탐지
+6,normal_10.json,normal,10,10,0,10,ROP 탐지
+6,normal_11.json,normal,11,11,0,11,ROP 탐지
+6,normal_12.json,normal,12,12,0,12,ROP 탐지
+7,attack_04.json,attack,4,2,2,4,정상
+7,attack_05.json,attack,5,2,3,5,정상
+7,attack_06.json,attack,6,3,3,6,정상
+7,attack_07.json,attack,7,3,4,7,ROP 탐지
+7,attack_08.json,attack,8,4,4,8,ROP 탐지
+7,attack_09.json,attack,9,4,5,9,ROP 탐지
+7,attack_10.json,attack,10,5,5,10,ROP 탐지
+7,attack_11.json,attack,11,5,6,11,ROP 탐지
+7,attack_12.json,attack,12,6,6,12,ROP 탐지
+7,attack_13.json,attack,13,6,7,13,ROP 탐지
+7,attack_14.json,attack,14,7,7,14,ROP 탐지
+7,attack_15.json,attack,15,7,8,15,ROP 탐지
+7,attack_16.json,attack,16,8,8,16,ROP 탐지
+7,attack_17.json,attack,17,8,9,17,ROP 탐지
+7,attack_18.json,attack,18,9,9,18,ROP 탐지
+7,attack_19.json,attack,19,9,10,19,ROP 탐지
+7,attack_20.json,attack,20,10,10,20,ROP 탐지
+7,normal_00.json,normal,0,0,0,0,정상
+7,normal_01.json,normal,1,1,0,1,정상
+7,normal_02.json,normal,2,2,0,2,정상
+7,normal_03.json,normal,3,3,0,3,정상
+7,normal_04.json,normal,4,4,0,4,정상
+7,normal_05.json,normal,5,5,0,5,정상
+7,normal_06.json,normal,6,6,0,6,정상
+7,normal_07.json,normal,7,7,0,7,ROP 탐지
+7,normal_08.json,normal,8,8,0,8,ROP 탐지
+7,normal_09.json,normal,9,9,0,9,ROP 탐지
+7,normal_10.json,normal,10,10,0,10,ROP 탐지
+7,normal_11.json,normal,11,11,0,11,ROP 탐지
+7,normal_12.json,normal,12,12,0,12,ROP 탐지
+8,attack_04.json,attack,4,2,2,4,정상
+8,attack_05.json,attack,5,2,3,5,정상
+8,attack_06.json,attack,6,3,3,6,정상
+8,attack_07.json,attack,7,3,4,7,정상
+8,attack_08.json,attack,8,4,4,8,ROP 탐지
+8,attack_09.json,attack,9,4,5,9,ROP 탐지
+8,attack_10.json,attack,10,5,5,10,ROP 탐지
+8,attack_11.json,attack,11,5,6,11,ROP 탐지
+8,attack_12.json,attack,12,6,6,12,ROP 탐지
+8,attack_13.json,attack,13,6,7,13,ROP 탐지
+8,attack_14.json,attack,14,7,7,14,ROP 탐지
+8,attack_15.json,attack,15,7,8,15,ROP 탐지
+8,attack_16.json,attack,16,8,8,16,ROP 탐지
+8,attack_17.json,attack,17,8,9,17,ROP 탐지
+8,attack_18.json,attack,18,9,9,18,ROP 탐지
+8,attack_19.json,attack,19,9,10,19,ROP 탐지
+8,attack_20.json,attack,20,10,10,20,ROP 탐지
+8,normal_00.json,normal,0,0,0,0,정상
+8,normal_01.json,normal,1,1,0,1,정상
+8,normal_02.json,normal,2,2,0,2,정상
+8,normal_03.json,normal,3,3,0,3,정상
+8,normal_04.json,normal,4,4,0,4,정상
+8,normal_05.json,normal,5,5,0,5,정상
+8,normal_06.json,normal,6,6,0,6,정상
+8,normal_07.json,normal,7,7,0,7,정상
+8,normal_08.json,normal,8,8,0,8,ROP 탐지
+8,normal_09.json,normal,9,9,0,9,ROP 탐지
+8,normal_10.json,normal,10,10,0,10,ROP 탐지
+8,normal_11.json,normal,11,11,0,11,ROP 탐지
+8,normal_12.json,normal,12,12,0,12,ROP 탐지
+9,attack_04.json,attack,4,2,2,4,정상
+9,attack_05.json,attack,5,2,3,5,정상
+9,attack_06.json,attack,6,3,3,6,정상
+9,attack_07.json,attack,7,3,4,7,정상
+9,attack_08.json,attack,8,4,4,8,정상
+9,attack_09.json,attack,9,4,5,9,ROP 탐지
+9,attack_10.json,attack,10,5,5,10,ROP 탐지
+9,attack_11.json,attack,11,5,6,11,ROP 탐지
+9,attack_12.json,attack,12,6,6,12,ROP 탐지
+9,attack_13.json,attack,13,6,7,13,ROP 탐지
+9,attack_14.json,attack,14,7,7,14,ROP 탐지
+9,attack_15.json,attack,15,7,8,15,ROP 탐지
+9,attack_16.json,attack,16,8,8,16,ROP 탐지
+9,attack_17.json,attack,17,8,9,17,ROP 탐지
+9,attack_18.json,attack,18,9,9,18,ROP 탐지
+9,attack_19.json,attack,19,9,10,19,ROP 탐지
+9,attack_20.json,attack,20,10,10,20,ROP 탐지
+9,normal_00.json,normal,0,0,0,0,정상
+9,normal_01.json,normal,1,1,0,1,정상
+9,normal_02.json,normal,2,2,0,2,정상
+9,normal_03.json,normal,3,3,0,3,정상
+9,normal_04.json,normal,4,4,0,4,정상
+9,normal_05.json,normal,5,5,0,5,정상
+9,normal_06.json,normal,6,6,0,6,정상
+9,normal_07.json,normal,7,7,0,7,정상
+9,normal_08.json,normal,8,8,0,8,정상
+9,normal_09.json,normal,9,9,0,9,ROP 탐지
+9,normal_10.json,normal,10,10,0,10,ROP 탐지
+9,normal_11.json,normal,11,11,0,11,ROP 탐지
+9,normal_12.json,normal,12,12,0,12,ROP 탐지
+10,attack_04.json,attack,4,2,2,4,정상
+10,attack_05.json,attack,5,2,3,5,정상
+10,attack_06.json,attack,6,3,3,6,정상
+10,attack_07.json,attack,7,3,4,7,정상
+10,attack_08.json,attack,8,4,4,8,정상
+10,attack_09.json,attack,9,4,5,9,정상
+10,attack_10.json,attack,10,5,5,10,ROP 탐지
+10,attack_11.json,attack,11,5,6,11,ROP 탐지
+10,attack_12.json,attack,12,6,6,12,ROP 탐지
+10,attack_13.json,attack,13,6,7,13,ROP 탐지
+10,attack_14.json,attack,14,7,7,14,ROP 탐지
+10,attack_15.json,attack,15,7,8,15,ROP 탐지
+10,attack_16.json,attack,16,8,8,16,ROP 탐지
+10,attack_17.json,attack,17,8,9,17,ROP 탐지
+10,attack_18.json,attack,18,9,9,18,ROP 탐지
+10,attack_19.json,attack,19,9,10,19,ROP 탐지
+10,attack_20.json,attack,20,10,10,20,ROP 탐지
+10,normal_00.json,normal,0,0,0,0,정상
+10,normal_01.json,normal,1,1,0,1,정상
+10,normal_02.json,normal,2,2,0,2,정상
+10,normal_03.json,normal,3,3,0,3,정상
+10,normal_04.json,normal,4,4,0,4,정상
+10,normal_05.json,normal,5,5,0,5,정상
+10,normal_06.json,normal,6,6,0,6,정상
+10,normal_07.json,normal,7,7,0,7,정상
+10,normal_08.json,normal,8,8,0,8,정상
+10,normal_09.json,normal,9,9,0,9,정상
+10,normal_10.json,normal,10,10,0,10,ROP 탐지
+10,normal_11.json,normal,11,11,0,11,ROP 탐지
+10,normal_12.json,normal,12,12,0,12,ROP 탐지
+11,attack_04.json,attack,4,2,2,4,정상
+11,attack_05.json,attack,5,2,3,5,정상
+11,attack_06.json,attack,6,3,3,6,정상
+11,attack_07.json,attack,7,3,4,7,정상
+11,attack_08.json,attack,8,4,4,8,정상
+11,attack_09.json,attack,9,4,5,9,정상
+11,attack_10.json,attack,10,5,5,10,정상
+11,attack_11.json,attack,11,5,6,11,ROP 탐지
+11,attack_12.json,attack,12,6,6,12,ROP 탐지
+11,attack_13.json,attack,13,6,7,13,ROP 탐지
+11,attack_14.json,attack,14,7,7,14,ROP 탐지
+11,attack_15.json,attack,15,7,8,15,ROP 탐지
+11,attack_16.json,attack,16,8,8,16,ROP 탐지
+11,attack_17.json,attack,17,8,9,17,ROP 탐지
+11,attack_18.json,attack,18,9,9,18,ROP 탐지
+11,attack_19.json,attack,19,9,10,19,ROP 탐지
+11,attack_20.json,attack,20,10,10,20,ROP 탐지
+11,normal_00.json,normal,0,0,0,0,정상
+11,normal_01.json,normal,1,1,0,1,정상
+11,normal_02.json,normal,2,2,0,2,정상
+11,normal_03.json,normal,3,3,0,3,정상
+11,normal_04.json,normal,4,4,0,4,정상
+11,normal_05.json,normal,5,5,0,5,정상
+11,normal_06.json,normal,6,6,0,6,정상
+11,normal_07.json,normal,7,7,0,7,정상
+11,normal_08.json,normal,8,8,0,8,정상
+11,normal_09.json,normal,9,9,0,9,정상
+11,normal_10.json,normal,10,10,0,10,정상
+11,normal_11.json,normal,11,11,0,11,ROP 탐지
+11,normal_12.json,normal,12,12,0,12,ROP 탐지
+12,attack_04.json,attack,4,2,2,4,정상
+12,attack_05.json,attack,5,2,3,5,정상
+12,attack_06.json,attack,6,3,3,6,정상
+12,attack_07.json,attack,7,3,4,7,정상
+12,attack_08.json,attack,8,4,4,8,정상
+12,attack_09.json,attack,9,4,5,9,정상
+12,attack_10.json,attack,10,5,5,10,정상
+12,attack_11.json,attack,11,5,6,11,정상
+12,attack_12.json,attack,12,6,6,12,ROP 탐지
+12,attack_13.json,attack,13,6,7,13,ROP 탐지
+12,attack_14.json,attack,14,7,7,14,ROP 탐지
+12,attack_15.json,attack,15,7,8,15,ROP 탐지
+12,attack_16.json,attack,16,8,8,16,ROP 탐지
+12,attack_17.json,attack,17,8,9,17,ROP 탐지
+12,attack_18.json,attack,18,9,9,18,ROP 탐지
+12,attack_19.json,attack,19,9,10,19,ROP 탐지
+12,attack_20.json,attack,20,10,10,20,ROP 탐지
+12,normal_00.json,normal,0,0,0,0,정상
+12,normal_01.json,normal,1,1,0,1,정상
+12,normal_02.json,normal,2,2,0,2,정상
+12,normal_03.json,normal,3,3,0,3,정상
+12,normal_04.json,normal,4,4,0,4,정상
+12,normal_05.json,normal,5,5,0,5,정상
+12,normal_06.json,normal,6,6,0,6,정상
+12,normal_07.json,normal,7,7,0,7,정상
+12,normal_08.json,normal,8,8,0,8,정상
+12,normal_09.json,normal,9,9,0,9,정상
+12,normal_10.json,normal,10,10,0,10,정상
+12,normal_11.json,normal,11,11,0,11,정상
+12,normal_12.json,normal,12,12,0,12,ROP 탐지
+13,attack_04.json,attack,4,2,2,4,정상
+13,attack_05.json,attack,5,2,3,5,정상
+13,attack_06.json,attack,6,3,3,6,정상
+13,attack_07.json,attack,7,3,4,7,정상
+13,attack_08.json,attack,8,4,4,8,정상
+13,attack_09.json,attack,9,4,5,9,정상
+13,attack_10.json,attack,10,5,5,10,정상
+13,attack_11.json,attack,11,5,6,11,정상
+13,attack_12.json,attack,12,6,6,12,정상
+13,attack_13.json,attack,13,6,7,13,ROP 탐지
+13,attack_14.json,attack,14,7,7,14,ROP 탐지
+13,attack_15.json,attack,15,7,8,15,ROP 탐지
+13,attack_16.json,attack,16,8,8,16,ROP 탐지
+13,attack_17.json,attack,17,8,9,17,ROP 탐지
+13,attack_18.json,attack,18,9,9,18,ROP 탐지
+13,attack_19.json,attack,19,9,10,19,ROP 탐지
+13,attack_20.json,attack,20,10,10,20,ROP 탐지
+13,normal_00.json,normal,0,0,0,0,정상
+13,normal_01.json,normal,1,1,0,1,정상
+13,normal_02.json,normal,2,2,0,2,정상
+13,normal_03.json,normal,3,3,0,3,정상
+13,normal_04.json,normal,4,4,0,4,정상
+13,normal_05.json,normal,5,5,0,5,정상
+13,normal_06.json,normal,6,6,0,6,정상
+13,normal_07.json,normal,7,7,0,7,정상
+13,normal_08.json,normal,8,8,0,8,정상
+13,normal_09.json,normal,9,9,0,9,정상
+13,normal_10.json,normal,10,10,0,10,정상
+13,normal_11.json,normal,11,11,0,11,정상
+13,normal_12.json,normal,12,12,0,12,정상
+14,attack_04.json,attack,4,2,2,4,정상
+14,attack_05.json,attack,5,2,3,5,정상
+14,attack_06.json,attack,6,3,3,6,정상
+14,attack_07.json,attack,7,3,4,7,정상
+14,attack_08.json,attack,8,4,4,8,정상
+14,attack_09.json,attack,9,4,5,9,정상
+14,attack_10.json,attack,10,5,5,10,정상
+14,attack_11.json,attack,11,5,6,11,정상
+14,attack_12.json,attack,12,6,6,12,정상
+14,attack_13.json,attack,13,6,7,13,정상
+14,attack_14.json,attack,14,7,7,14,ROP 탐지
+14,attack_15.json,attack,15,7,8,15,ROP 탐지
+14,attack_16.json,attack,16,8,8,16,ROP 탐지
+14,attack_17.json,attack,17,8,9,17,ROP 탐지
+14,attack_18.json,attack,18,9,9,18,ROP 탐지
+14,attack_19.json,attack,19,9,10,19,ROP 탐지
+14,attack_20.json,attack,20,10,10,20,ROP 탐지
+14,normal_00.json,normal,0,0,0,0,정상
+14,normal_01.json,normal,1,1,0,1,정상
+14,normal_02.json,normal,2,2,0,2,정상
+14,normal_03.json,normal,3,3,0,3,정상
+14,normal_04.json,normal,4,4,0,4,정상
+14,normal_05.json,normal,5,5,0,5,정상
+14,normal_06.json,normal,6,6,0,6,정상
+14,normal_07.json,normal,7,7,0,7,정상
+14,normal_08.json,normal,8,8,0,8,정상
+14,normal_09.json,normal,9,9,0,9,정상
+14,normal_10.json,normal,10,10,0,10,정상
+14,normal_11.json,normal,11,11,0,11,정상
+14,normal_12.json,normal,12,12,0,12,정상
+15,attack_04.json,attack,4,2,2,4,정상
+15,attack_05.json,attack,5,2,3,5,정상
+15,attack_06.json,attack,6,3,3,6,정상
+15,attack_07.json,attack,7,3,4,7,정상
+15,attack_08.json,attack,8,4,4,8,정상
+15,attack_09.json,attack,9,4,5,9,정상
+15,attack_10.json,attack,10,5,5,10,정상
+15,attack_11.json,attack,11,5,6,11,정상
+15,attack_12.json,attack,12,6,6,12,정상
+15,attack_13.json,attack,13,6,7,13,정상
+15,attack_14.json,attack,14,7,7,14,정상
+15,attack_15.json,attack,15,7,8,15,ROP 탐지
+15,attack_16.json,attack,16,8,8,16,ROP 탐지
+15,attack_17.json,attack,17,8,9,17,ROP 탐지
+15,attack_18.json,attack,18,9,9,18,ROP 탐지
+15,attack_19.json,attack,19,9,10,19,ROP 탐지
+15,attack_20.json,attack,20,10,10,20,ROP 탐지
+15,normal_00.json,normal,0,0,0,0,정상
+15,normal_01.json,normal,1,1,0,1,정상
+15,normal_02.json,normal,2,2,0,2,정상
+15,normal_03.json,normal,3,3,0,3,정상
+15,normal_04.json,normal,4,4,0,4,정상
+15,normal_05.json,normal,5,5,0,5,정상
+15,normal_06.json,normal,6,6,0,6,정상
+15,normal_07.json,normal,7,7,0,7,정상
+15,normal_08.json,normal,8,8,0,8,정상
+15,normal_09.json,normal,9,9,0,9,정상
+15,normal_10.json,normal,10,10,0,10,정상
+15,normal_11.json,normal,11,11,0,11,정상
+15,normal_12.json,normal,12,12,0,12,정상
+16,attack_04.json,attack,4,2,2,4,정상
+16,attack_05.json,attack,5,2,3,5,정상
+16,attack_06.json,attack,6,3,3,6,정상
+16,attack_07.json,attack,7,3,4,7,정상
+16,attack_08.json,attack,8,4,4,8,정상
+16,attack_09.json,attack,9,4,5,9,정상
+16,attack_10.json,attack,10,5,5,10,정상
+16,attack_11.json,attack,11,5,6,11,정상
+16,attack_12.json,attack,12,6,6,12,정상
+16,attack_13.json,attack,13,6,7,13,정상
+16,attack_14.json,attack,14,7,7,14,정상
+16,attack_15.json,attack,15,7,8,15,정상
+16,attack_16.json,attack,16,8,8,16,ROP 탐지
+16,attack_17.json,attack,17,8,9,17,ROP 탐지
+16,attack_18.json,attack,18,9,9,18,ROP 탐지
+16,attack_19.json,attack,19,9,10,19,ROP 탐지
+16,attack_20.json,attack,20,10,10,20,ROP 탐지
+16,normal_00.json,normal,0,0,0,0,정상
+16,normal_01.json,normal,1,1,0,1,정상
+16,normal_02.json,normal,2,2,0,2,정상
+16,normal_03.json,normal,3,3,0,3,정상
+16,normal_04.json,normal,4,4,0,4,정상
+16,normal_05.json,normal,5,5,0,5,정상
+16,normal_06.json,normal,6,6,0,6,정상
+16,normal_07.json,normal,7,7,0,7,정상
+16,normal_08.json,normal,8,8,0,8,정상
+16,normal_09.json,normal,9,9,0,9,정상
+16,normal_10.json,normal,10,10,0,10,정상
+16,normal_11.json,normal,11,11,0,11,정상
+16,normal_12.json,normal,12,12,0,12,정상
+17,attack_04.json,attack,4,2,2,4,정상
+17,attack_05.json,attack,5,2,3,5,정상
+17,attack_06.json,attack,6,3,3,6,정상
+17,attack_07.json,attack,7,3,4,7,정상
+17,attack_08.json,attack,8,4,4,8,정상
+17,attack_09.json,attack,9,4,5,9,정상
+17,attack_10.json,attack,10,5,5,10,정상
+17,attack_11.json,attack,11,5,6,11,정상
+17,attack_12.json,attack,12,6,6,12,정상
+17,attack_13.json,attack,13,6,7,13,정상
+17,attack_14.json,attack,14,7,7,14,정상
+17,attack_15.json,attack,15,7,8,15,정상
+17,attack_16.json,attack,16,8,8,16,정상
+17,attack_17.json,attack,17,8,9,17,ROP 탐지
+17,attack_18.json,attack,18,9,9,18,ROP 탐지
+17,attack_19.json,attack,19,9,10,19,ROP 탐지
+17,attack_20.json,attack,20,10,10,20,ROP 탐지
+17,normal_00.json,normal,0,0,0,0,정상
+17,normal_01.json,normal,1,1,0,1,정상
+17,normal_02.json,normal,2,2,0,2,정상
+17,normal_03.json,normal,3,3,0,3,정상
+17,normal_04.json,normal,4,4,0,4,정상
+17,normal_05.json,normal,5,5,0,5,정상
+17,normal_06.json,normal,6,6,0,6,정상
+17,normal_07.json,normal,7,7,0,7,정상
+17,normal_08.json,normal,8,8,0,8,정상
+17,normal_09.json,normal,9,9,0,9,정상
+17,normal_10.json,normal,10,10,0,10,정상
+17,normal_11.json,normal,11,11,0,11,정상
+17,normal_12.json,normal,12,12,0,12,정상
